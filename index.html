@@ -1,0 +1,74 @@
+<!DOCTYPE HTML>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title>Portfolio</title>
+		<link rel="stylesheet" type="text/css" href="style.css">
+	</head>
+
+	<body>
+		<header id= "hero">
+			<video autoplay loop muted id="video-background">
+				<!-- Use a small, low-res video file for demonstration/performance -->
+				<source src="background-loop.mp4" type="video/mp4">
+				Your browser does not support the video tag.
+			</video>
+			<nav class="navbar">
+				<span class="logo">My Portfolio</span>
+				<ul class="nav-links">
+					<li><a href="#about">About</a></li>
+					<li><a href="#skills">Skills</a></li>
+					<li><a href="#projects">Projects</a></li>
+					<li><a href="#contact">Contact</a></li>
+				</ul>
+				<button class="menu-toggle" aria-expanded="false" aria-label="Toggle navigation" id="menu-button">
+				<!-- Hamburger icon can be a simple text or SVG -->
+				☰
+				Page 3/9
+				</button>
+			</nav>
+			<div class="hero-content">
+				<h1>Palisa Manandhar</h1>
+				<p>Frontend Developer & UI/UX Enthusiast</p>
+			</div>
+		</header>
+
+		<section id= "about">
+			<h3>About:</h3>
+			<p>This is about section.</p>
+			<img src="images/jihyo.jpg" alt="Picture" class="jihyo" width="200"/>
+		</section>
+
+		<section id= "skills">
+			<h3>Skills:</h3>
+			<p>This is skills section.</p>
+			<div class="skills-box">
+		        <span>HTML</span>
+		        <span>CSS</span>
+		        <span>JavaScript</span>
+		        <span>React</span>
+		        <span>Git</span>
+		        <span>UI/UX</span>
+		    </div>
+		</section>
+
+		<section id= "projects">
+			<h3>Projects:</h3>
+			<p>This is projects section.</p>
+		</section>
+
+		<section id= "contact">
+			<h3>Contact:</h3>
+			<p>This is contact section.</p>
+			<form id="contact-form">
+		        <input type="text" id="name" placeholder="Your Name" required>
+		        <input type="email" id="email" placeholder="Email" required>
+		        <textarea id="message" placeholder="Your Message"></textarea>
+		        <button type="submit">Send Message</button>
+		    </form>
+		    <p id="form-message"></p>
+		</section>
+		<footer id="footer">Copyright © 2023 Palisa Manandhar. All rights reserved.</footer>
+		<script src="script.js"></script>
+	</body>
+</html>

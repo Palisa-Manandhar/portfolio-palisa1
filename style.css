@@ -1,0 +1,174 @@
+/**{
+	background-color: #B4C0DF;
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: sans serif;
+
+}
+
+.navbar{
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+#projects{
+	display: grid;
+}*/
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: white;
+    background: #111;
+}
+
+
+#video-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+.navbar {
+   display: flex;
+	flex-direction: column; /* Stacks items vertically on small screens */
+	align-items: center;
+	padding: 1rem;
+	position: relative;
+	z-index: 10;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+	display: none; /* Hide links by default on mobile */
+	flex-direction: column;
+	width: 100%;
+	text-align: center;
+}
+
+.nav-links.open {
+    display: flex;
+}
+
+.menu-toggle {
+    display: none;
+}
+
+#hero {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+}
+
+/* SECTION STYLES */
+section {
+    padding: 3rem 10%;
+}
+
+/* SKILLS (FLEXBOX) */
+.skills-box {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.skills-box span {
+    background: #333;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+/* PROJECTS GRID */
+/*#projects-grid {
+    display: grid;*/
+	/* This creates columns that are at least 300px wide, and as many as can fit */
+	/*grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+	gap: 2rem;
+	padding: 2rem;
+}*/
+
+/*
+.project-card {
+    background: #2c2c2c;
+	border-radius: 8px;
+	padding: 1.5rem;
+	box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}*/
+
+/* CONTACT FORM */
+#contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+#contact-form input, #contact-form textarea, #contact-form button {
+    padding: 0.8rem;
+    border-radius: 5px;
+    border: none;
+}
+
+#contact-form button {
+    background: #444;
+    color: white;
+    cursor: pointer;
+}
+
+#contact-form button:hover{
+    background-color: white;
+    color: black;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    background: #000;
+    padding: 1rem 0;
+    margin-top: 2rem;
+}
+
+/* Desktop / Tablet Styles (Overrides Mobile Styles) */
+
+@media screen and (min-width: 768px) {
+	/* Flexbox for Navigation (Horizontal on larger screens) */
+	.navbar {
+		flex-direction: row; /* Horizontal layout */
+		justify-content: space-between;
+	}
+	.nav-links {
+		display: flex; /* Always show links */
+		flex-direction: row;
+		width: auto;
+	}
+	.menu-toggle {
+		display: none; /* Hide the mobile menu button */
+	}
+	/* Adjust padding for main content */
+	section {
+		padding: 4rem 8%;
+	}
+}
